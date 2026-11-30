@@ -14,14 +14,14 @@ x install Stirling-PDF
 
 ## Code insight
 
-Total: **1,753,628** lines of code across **7774** files in the top 5 languages.
+Total: **1,754,536** lines of code across **7781** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Toml | 557,660 | 20 | 95,143 | 48 |
+| Toml | 557,657 | 20 | 95,144 | 48 |
 | Java | 379,062 | 35,818 | 64,229 | 2769 |
-| TypeScript | 328,048 | 34,970 | 32,882 | 2562 |
-| Tsx | 319,697 | 16,279 | 25,627 | 2303 |
+| TypeScript | 328,440 | 35,014 | 32,905 | 2565 |
+| Tsx | 320,208 | 16,310 | 25,669 | 2307 |
 | Json | 72,156 | 0 | 8 | 92 |
 
 ## OpenSSF Scorecard
@@ -31,8 +31,8 @@ Overall score: **7 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Fuzzing** (0/10) — project is not fuzzed
 - **CI-Tests** (-1/10) — internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Alt…
+- **SAST** (-1/10) — internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although …
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.5.0` (2026-11-22)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-29
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 97,677 · **Forks**: 9,317 · **Open issues**: 2,055 · **Contributors**: 322
+- **Stars**: 97,741 · **Forks**: 9,323 · **Open issues**: 2,056 · **Contributors**: 322
 
 ## Totals (cumulative)
 
-- **Releases**: 196 · **Merged PRs**: 4937 · **Open PRs**: 239 · **Closed issues**: 1809 · **Open issues**: 246 · **Commits**: 6643
+- **Releases**: 196 · **Merged PRs**: 4939 · **Open PRs**: 224 · **Closed issues**: 1810 · **Open issues**: 246 · **Commits**: 6645
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 163 | 132 | 9 | 37 | 211 |
-| last60d | 2026-09-30 | 8 | 335 | 210 | 39 | 78 | 411 |
-| 90d | 2026-08-31 | 10 | 657 | 232 | 65 | 107 | 711 |
-| last180d | 2026-06-02 | 18 | 1388 | 239 | 151 | 153 | 1445 |
-| 360d | 2025-12-04 | 50 | 2107 | 239 | 327 | 197 | 2131 |
-| last720d | 2024-12-09 | 99 | 3818 | 239 | 865 | 227 | 3965 |
+| 30d | 2026-10-31 | 3 | 156 | 131 | 10 | 36 | 169 |
+| last60d | 2026-10-01 | 8 | 324 | 195 | 38 | 78 | 333 |
+| 90d | 2026-09-01 | 10 | 656 | 217 | 66 | 107 | 661 |
+| last180d | 2026-06-03 | 18 | 1382 | 224 | 152 | 153 | 1403 |
+| 360d | 2025-12-05 | 50 | 2107 | 224 | 326 | 197 | 2113 |
+| last720d | 2024-12-10 | 99 | 3818 | 224 | 863 | 227 | 3963 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for Stirling-PDF lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:52:24Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:50:34Z._
