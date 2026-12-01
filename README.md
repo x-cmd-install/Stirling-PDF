@@ -14,14 +14,14 @@ x install Stirling-PDF
 
 ## Code insight
 
-Total: **1,754,536** lines of code across **7781** files in the top 5 languages.
+Total: **1,760,233** lines of code across **7817** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Toml | 557,657 | 20 | 95,144 | 48 |
-| Java | 379,062 | 35,818 | 64,229 | 2769 |
-| TypeScript | 328,440 | 35,014 | 32,905 | 2565 |
-| Tsx | 320,208 | 16,310 | 25,669 | 2307 |
+| Toml | 557,686 | 20 | 95,142 | 48 |
+| Java | 379,576 | 35,845 | 64,279 | 2771 |
+| TypeScript | 330,128 | 35,183 | 33,053 | 2576 |
+| Tsx | 323,049 | 16,555 | 25,835 | 2330 |
 | Json | 72,156 | 0 | 8 | 92 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.5.0` (2026-11-22)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-01
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 97,741 · **Forks**: 9,323 · **Open issues**: 2,056 · **Contributors**: 322
+- **Stars**: 97,855 · **Forks**: 9,322 · **Open issues**: 2,058 · **Contributors**: 322
 
 ## Totals (cumulative)
 
-- **Releases**: 196 · **Merged PRs**: 4939 · **Open PRs**: 224 · **Closed issues**: 1810 · **Open issues**: 246 · **Commits**: 6645
+- **Releases**: 196 · **Merged PRs**: 4954 · **Open PRs**: 230 · **Closed issues**: 1810 · **Open issues**: 248 · **Commits**: 6660
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 156 | 131 | 10 | 36 | 169 |
-| last60d | 2026-10-01 | 8 | 324 | 195 | 38 | 78 | 333 |
-| 90d | 2026-09-01 | 10 | 656 | 217 | 66 | 107 | 661 |
-| last180d | 2026-06-03 | 18 | 1382 | 224 | 152 | 153 | 1403 |
-| 360d | 2025-12-05 | 50 | 2107 | 224 | 326 | 197 | 2113 |
-| last720d | 2024-12-10 | 99 | 3818 | 224 | 863 | 227 | 3963 |
+| 30d | 2026-11-01 | 3 | 171 | 138 | 10 | 38 | 184 |
+| last60d | 2026-10-02 | 7 | 337 | 200 | 37 | 79 | 348 |
+| 90d | 2026-09-02 | 10 | 654 | 223 | 66 | 106 | 676 |
+| last180d | 2026-06-04 | 18 | 1394 | 230 | 151 | 152 | 1418 |
+| 360d | 2025-12-06 | 49 | 2120 | 230 | 324 | 199 | 2128 |
+| last720d | 2024-12-11 | 99 | 3830 | 230 | 863 | 229 | 3973 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for Stirling-PDF lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:50:34Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:09:05Z._
