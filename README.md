@@ -42,44 +42,44 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.6.0` (2026-11-22)
+- **Latest**: `v3.6.0` (2026-12-12)
 - **Last commit**: 2026-12-12
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 98,684 · **Forks**: 9,259 · **Open issues**: 2,075 · **Contributors**: 325
+- **Stars**: 98,743 · **Forks**: 9,262 · **Open issues**: 2,081 · **Contributors**: 325
 
 ## Totals (cumulative)
 
-- **Releases**: 197 · **Merged PRs**: 5031 · **Open PRs**: 216 · **Closed issues**: 1819 · **Open issues**: 256 · **Commits**: 6737
+- **Releases**: 197 · **Merged PRs**: 5031 · **Open PRs**: 231 · **Closed issues**: 1830 · **Open issues**: 251 · **Commits**: 6737
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 173 | 109 | 13 | 40 | 221 |
-| last60d | 2026-10-13 | 7 | 348 | 167 | 34 | 83 | 387 |
-| 90d | 2026-09-13 | 11 | 601 | 205 | 65 | 111 | 690 |
-| last180d | 2026-06-15 | 18 | 1367 | 216 | 151 | 159 | 1395 |
-| 360d | 2025-12-17 | 47 | 2155 | 216 | 314 | 202 | 2179 |
-| last720d | 2024-12-22 | 95 | 3830 | 216 | 841 | 237 | 3835 |
+| 30d | 2026-11-13 | 3 | 165 | 126 | 15 | 41 | 169 |
+| last60d | 2026-10-14 | 7 | 336 | 182 | 40 | 81 | 360 |
+| 90d | 2026-09-14 | 11 | 588 | 220 | 71 | 111 | 601 |
+| last180d | 2026-06-16 | 18 | 1358 | 231 | 159 | 155 | 1344 |
+| 360d | 2025-12-18 | 47 | 2152 | 231 | 323 | 198 | 2149 |
+| last720d | 2024-12-23 | 95 | 3829 | 231 | 851 | 232 | 3803 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [latest.json](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/latest.json) | 5.4 KiB | `other` |
-| [Stirling-PDF-linux-x86_64.AppImage](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-linux-x86_64.AppImage) | 305.9 MiB | `native/linux/x64` |
-| [Stirling-PDF-linux-x86_64.deb](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-linux-x86_64.deb) | 229.4 MiB | `native/linux/x64` |
-| [Stirling-PDF-linux-x86_64.rpm](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-linux-x86_64.rpm) | 227.0 MiB | `native/linux/x64` |
-| [Stirling-PDF-macos-universal.app.tar.gz](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-macos-universal.app.tar.gz) | 279.7 MiB | `native/darwin/x64` |
-| [Stirling-PDF-macos-universal.dmg](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-macos-universal.dmg) | 279.2 MiB | `native/darwin/x64` |
-| [Stirling-PDF-server.jar](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-server.jar) | 220.9 MiB | `other` |
-| [Stirling-PDF-windows-arm64-setup.exe](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-windows-arm64-setup.exe) | 207.2 MiB | `native/win/arm64` |
-| [Stirling-PDF-windows-x86_64.msi](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-windows-x86_64.msi) | 223.8 MiB | `native/win/x64` |
-| [Stirling-PDF-with-login.jar](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-with-login.jar) | 397.9 MiB | `other` |
-| [Stirling-PDF.jar](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF.jar) | 313.0 MiB | `other` |
+| [latest.json](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.0/latest.json) | 5.4 KiB | `other` |
+| [Stirling-PDF-linux-x86_64.AppImage](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.0/Stirling-PDF-linux-x86_64.AppImage) | 306.3 MiB | `native/linux/x64` |
+| [Stirling-PDF-linux-x86_64.deb](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.0/Stirling-PDF-linux-x86_64.deb) | 229.8 MiB | `native/linux/x64` |
+| [Stirling-PDF-linux-x86_64.rpm](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.0/Stirling-PDF-linux-x86_64.rpm) | 227.4 MiB | `native/linux/x64` |
+| [Stirling-PDF-macos-universal.app.tar.gz](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.0/Stirling-PDF-macos-universal.app.tar.gz) | 282.0 MiB | `native/darwin/x64` |
+| [Stirling-PDF-macos-universal.dmg](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.0/Stirling-PDF-macos-universal.dmg) | 281.5 MiB | `native/darwin/x64` |
+| [Stirling-PDF-server.jar](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.0/Stirling-PDF-server.jar) | 218.4 MiB | `other` |
+| [Stirling-PDF-windows-arm64-setup.exe](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.0/Stirling-PDF-windows-arm64-setup.exe) | 207.5 MiB | `native/win/arm64` |
+| [Stirling-PDF-windows-x86_64.msi](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.0/Stirling-PDF-windows-x86_64.msi) | 223.8 MiB | `native/win/x64` |
+| [Stirling-PDF-with-login.jar](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.0/Stirling-PDF-with-login.jar) | 384.8 MiB | `other` |
+| [Stirling-PDF.jar](https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.0/Stirling-PDF.jar) | 299.7 MiB | `other` |
 
 ## Improve this data
 
@@ -90,4 +90,4 @@ Install metadata for Stirling-PDF lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:59:32Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:41:12Z._
