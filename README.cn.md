@@ -14,15 +14,15 @@ x install Stirling-PDF
 
 ## 代码洞察
 
-合计: **1,797,336** 行代码（覆盖前 5 种语言、共 **7950** 个文件）。
+合计: **1,800,076** 行代码（覆盖前 5 种语言、共 **7952** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Toml | 574,176 | 21 | 96,915 | 48 |
-| Java | 383,183 | 35,977 | 64,782 | 2787 |
-| TypeScript | 345,753 | 36,811 | 34,295 | 2668 |
-| Tsx | 328,410 | 16,787 | 26,211 | 2354 |
-| Json | 70,927 | 0 | 9 | 93 |
+| Toml | 574,175 | 21 | 96,914 | 48 |
+| Java | 383,043 | 35,956 | 64,805 | 2784 |
+| TypeScript | 347,634 | 36,827 | 34,472 | 2673 |
+| Tsx | 328,752 | 17,201 | 26,233 | 2354 |
+| Json | 70,928 | 0 | 9 | 93 |
 
 ## OpenSSF Scorecard 评分
 
@@ -31,7 +31,7 @@ x install Stirling-PDF
 评分最低的几项:
 
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **CI-Tests** (-1/10) — internal error: internal error: Client.Repositories.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Alt…
 - **SAST** (-1/10) — internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although …
 
 ## 源代码
@@ -43,27 +43,27 @@ x install Stirling-PDF
 ## 发布
 
 - **最新版本**: `v3.6.1` (2026-12-13)
-- **最近提交**: 2026-12-14
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 98,825 · **Fork**: 9,267 · **开放 issue**: 2,086 · **贡献者**: 325
+- **Star**: 98,947 · **Fork**: 9,256 · **开放 issue**: 2,089 · **贡献者**: 325
 
 ## 累计统计
 
-- **发布数**: 198 · **已合并 PR**: 5034 · **开放 PR**: 230 · **已关闭 issue**: 1832 · **开放 issue**: 254 · **提交数**: 6740
+- **发布数**: 198 · **已合并 PR**: 5042 · **开放 PR**: 228 · **已关闭 issue**: 1832 · **开放 issue**: 257 · **提交数**: 6748
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 4 | 156 | 124 | 17 | 44 | 172 |
-| last60d | 2026-10-15 | 8 | 335 | 180 | 41 | 81 | 363 |
-| 90d | 2026-09-15 | 12 | 575 | 218 | 69 | 110 | 604 |
-| last180d | 2026-06-17 | 19 | 1348 | 230 | 161 | 158 | 1347 |
-| 360d | 2025-12-19 | 47 | 2155 | 230 | 325 | 201 | 2152 |
-| last720d | 2024-12-24 | 96 | 3831 | 230 | 852 | 235 | 3806 |
+| 30d | 2026-11-15 | 4 | 163 | 121 | 16 | 45 | 180 |
+| last60d | 2026-10-16 | 7 | 341 | 176 | 39 | 82 | 371 |
+| 90d | 2026-09-16 | 12 | 570 | 216 | 69 | 113 | 612 |
+| last180d | 2026-06-18 | 19 | 1349 | 228 | 159 | 161 | 1355 |
+| 360d | 2025-12-20 | 47 | 2161 | 228 | 325 | 204 | 2160 |
+| last720d | 2024-12-25 | 96 | 3838 | 228 | 852 | 238 | 3813 |
 
 ## Release 资产
 
@@ -90,4 +90,4 @@ Stirling-PDF 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T15:34:36Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T20:25:52Z._
