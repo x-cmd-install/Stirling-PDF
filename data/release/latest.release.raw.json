@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5568,
       "digest": "sha256:d270ffa20a1aa209e6a4c83b72ca10bd7e089ef15777347e63e8183d15b6f7c8",
-      "download_count": 26227,
+      "download_count": 35844,
       "created_at": "2026-12-13T23:49:15Z",
       "updated_at": "2026-12-13T23:49:15Z",
       "browser_download_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/latest.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 321165816,
       "digest": "sha256:0f84bfdc36ab05785a38e1e089425336e44772e0384d19f834705f44faf1692b",
-      "download_count": 322,
+      "download_count": 410,
       "created_at": "2026-12-13T23:49:15Z",
       "updated_at": "2026-12-13T23:49:38Z",
       "browser_download_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF-linux-x86_64.AppImage"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 241005618,
       "digest": "sha256:6fc9372bd339118e5b841deca5d687ff8592e779868b0b110aa6058cce336e91",
-      "download_count": 1863,
+      "download_count": 2581,
       "created_at": "2026-12-13T23:49:15Z",
       "updated_at": "2026-12-13T23:49:36Z",
       "browser_download_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF-linux-x86_64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 238413200,
       "digest": "sha256:07990a5701b8c5f0cdd81ad7311fa8af37f2590e9c0644a8d065e403defdfe23",
-      "download_count": 191,
+      "download_count": 260,
       "created_at": "2026-12-13T23:49:15Z",
       "updated_at": "2026-12-13T23:49:32Z",
       "browser_download_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF-linux-x86_64.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 295674549,
       "digest": "sha256:851aa0c0ccda4840908e67d8a9c928b2608610ae6ee378092a3075a0798d8f77",
-      "download_count": 918,
+      "download_count": 1177,
       "created_at": "2026-12-13T23:49:15Z",
       "updated_at": "2026-12-13T23:49:35Z",
       "browser_download_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF-macos-universal.app.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 295192845,
       "digest": "sha256:24c9f2f2212540179b4fb3d819dfc8fa346f8c2212f08b4077e91858469761ef",
-      "download_count": 1956,
+      "download_count": 2472,
       "created_at": "2026-12-13T23:49:15Z",
       "updated_at": "2026-12-13T23:49:35Z",
       "browser_download_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF-macos-universal.dmg"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 229056459,
       "digest": "sha256:5864f0d05f61d47563065eb465d859fef09821bea450da6f290c5efdf9c759d0",
-      "download_count": 192,
+      "download_count": 287,
       "created_at": "2026-12-13T23:49:15Z",
       "updated_at": "2026-12-13T23:49:32Z",
       "browser_download_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF-server.jar"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 217519120,
       "digest": "sha256:388b6dc8c7c4d4106f0aaaf62350a2b522f45cb1650f131733dc1acfe17feb2a",
-      "download_count": 878,
+      "download_count": 1194,
       "created_at": "2026-12-13T23:49:15Z",
       "updated_at": "2026-12-13T23:49:31Z",
       "browser_download_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF-windows-arm64-setup.exe"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 234655744,
       "digest": "sha256:3ca37ee5fcb5d5de17ee31de1d91eac3913837298303801109d5041c0e752d52",
-      "download_count": 17402,
+      "download_count": 22646,
       "created_at": "2026-12-13T23:49:15Z",
       "updated_at": "2026-12-13T23:49:37Z",
       "browser_download_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF-windows-x86_64.msi"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 403487744,
       "digest": "sha256:af1b9e731f4f250ae38e036f1c45f26ff90f104f6aae1311366713d4ab85ab83",
-      "download_count": 559,
+      "download_count": 737,
       "created_at": "2026-12-13T23:49:15Z",
       "updated_at": "2026-12-13T23:49:44Z",
       "browser_download_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF-with-login.jar"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 314261284,
       "digest": "sha256:6183dd32d427af06accf061f2bb838feb8813c4a444292acb336c583ac1743ad",
-      "download_count": 1608,
+      "download_count": 2221,
       "created_at": "2026-12-13T23:49:15Z",
       "updated_at": "2026-12-13T23:49:41Z",
       "browser_download_url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.6.1/Stirling-PDF.jar"
