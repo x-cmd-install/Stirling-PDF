@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 99,255 · **Forks**: 8,892 · **Open issues**: 2,106 · **Contributors**: 325
+- **Stars**: 99,352 · **Forks**: 8,900 · **Open issues**: 2,108 · **Contributors**: 325
 
 ## Totals (cumulative)
 
-- **Releases**: 199 · **Merged PRs**: 5066 · **Open PRs**: 238 · **Closed issues**: 1838 · **Open issues**: 268 · **Commits**: 6772
+- **Releases**: 199 · **Merged PRs**: 5066 · **Open PRs**: 242 · **Closed issues**: 1838 · **Open issues**: 270 · **Commits**: 6772
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 4 | 161 | 124 | 17 | 50 | 204 |
-| last60d | 2026-10-21 | 8 | 340 | 178 | 29 | 86 | 395 |
-| 90d | 2026-09-21 | 13 | 560 | 226 | 68 | 124 | 636 |
-| last180d | 2026-06-23 | 18 | 1339 | 238 | 150 | 168 | 1379 |
-| 360d | 2025-12-25 | 48 | 2160 | 238 | 327 | 216 | 2184 |
-| last720d | 2024-12-30 | 97 | 3853 | 238 | 853 | 250 | 3831 |
+| 30d | 2026-11-21 | 4 | 148 | 126 | 16 | 52 | 155 |
+| last60d | 2026-10-22 | 7 | 332 | 178 | 29 | 84 | 357 |
+| 90d | 2026-09-22 | 13 | 547 | 228 | 68 | 125 | 571 |
+| last180d | 2026-06-24 | 18 | 1333 | 242 | 150 | 170 | 1350 |
+| 360d | 2025-12-26 | 48 | 2159 | 242 | 327 | 218 | 2162 |
+| last720d | 2024-12-31 | 97 | 3853 | 242 | 853 | 252 | 3829 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for Stirling-PDF lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:25:58Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:25:35Z._
